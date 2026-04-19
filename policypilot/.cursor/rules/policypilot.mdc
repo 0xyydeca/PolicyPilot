@@ -1,0 +1,25 @@
+---
+description: build rules for the local RAG + agent demo
+alwaysApply: true
+---
+
+Use Python 3.11, Streamlit, LangChain v1, and local FAISS.
+Prefer small typed modules and pure functions.
+Do not introduce cloud infrastructure or a database.
+Keep the demo runnable **without Cursor** (plain pip / Docker), using:
+
+1. `python ingest.py`
+2. `streamlit run app.py`
+3. `docker build` / `docker run`
+
+Use Cursor (rules, plan mode, indexing, @-refs) to scaffold and review only; do not add Cursor as a runtime dependency.
+Do **not** add `data/` or sample `*.md` to `.cursorignore` / `.cursorindexingignore` — keep the corpus indexed for @-references.
+
+## Plan prompt (copy into Plan)
+
+Build a local-first Streamlit app named PolicyPilot.
+Use LangChain create_agent with two tools:
+1) search_internal_docs backed by FAISS
+2) calculator for arithmetic
+Create files: config.py, ingest.py, rag.py, tools.py, app.py, eval.py, Dockerfile, README.md.
+Keep the code minimal, typed, and easy to explain in an interview.

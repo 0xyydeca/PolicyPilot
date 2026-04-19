@@ -1,0 +1,10 @@
+# Privacy: exclude secrets/venv/generated blobs from indexing; use Cursor Privacy Mode for sensitive work.
+# Same intent as .cursorignore: exclude noise, not the sample corpus.
+# Do not list policypilot/data/ — markdown policies should stay indexed.
+.env
+policypilot/.env
+.venv/
+policypilot/.venv/
+policypilot/storage/faiss_index/
+**/__pycache__/
+*.pyc

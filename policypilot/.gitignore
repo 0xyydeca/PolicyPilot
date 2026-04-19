@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.env
+storage/faiss_index/*
+!storage/faiss_index/.gitkeep
+*.pyc

@@ -1,0 +1,9 @@
+# Privacy: exclude secrets and generated artifacts from indexing (use Privacy Mode for sensitive work).
+# Keep policypilot/data/*.md indexed — do not add data/ here.
+.env
+policypilot/.env
+.venv/
+policypilot/.venv/
+policypilot/storage/faiss_index/
+**/__pycache__/
+*.pyc

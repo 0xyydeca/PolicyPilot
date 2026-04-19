@@ -1,0 +1,5 @@
+# Optional venv at repository root
+.venv/
+venv/
+
+.DS_Store
